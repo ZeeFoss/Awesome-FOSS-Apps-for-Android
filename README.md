@@ -66,6 +66,11 @@ Here is a list of ten of the best FOSS apps you should try.
 > 
 > -   **GitHub**: [`signalapp/Signal-Android`](https://github.com/signalapp/Signal-Android)
 
+### 11. yoio
+> A Brazilian rule-based chatbot with no AI and no language model. It learns words and ways of talking from conversation and builds its own replies.
+> 
+> -   **GitHub**: [`bitchballout/yoio-bot`](https://github.com/bitchballout/yoio-bot)
+
 ---
 
 ## 🤝 Contributing
