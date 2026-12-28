@@ -68,6 +68,13 @@ Here is a list of ten of the best FOSS apps you should try.
 
 ---
 
+### 11. Mohnish Island
+> A Dynamic Island style live-activities app for Android with a media pill, timers, notes and more, all on-device. It has no INTERNET permission, no ads and no tracking.
+>
+> - **GitHub**: [`mohnish-ydv/mohnish-island`](https://github.com/mohnish-ydv/mohnish-island)
+
+---
+
 ## 🤝 Contributing
 
 Feel free to suggest more useful FOSS apps by opening an issue or a pull request. Make sure your suggestion is truly open-source and provides a unique value proposition.
